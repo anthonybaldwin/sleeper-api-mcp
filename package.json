@@ -1,11 +1,15 @@
 {
   "name": "sleeper-api-mcp",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "MCP server for Sleeper fantasy football API",
   "type": "module",
   "scripts": {
     "build": "bun build src/index.ts --compile --outfile sleeper-mcp",
-    "dev": "bun run src/index.ts"
+    "dev": "bun run src/index.ts",
+    "start": "bun run src/index.ts",
+    "typecheck": "tsc -p .",
+    "test": "bun test",
+    "smoke": "bun run scripts/smoke.ts"
   },
   "keywords": [
     "mcp",
@@ -15,6 +19,12 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.18.0"
+    "@modelcontextprotocol/server": "^2.5.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.8.0"
   }
 }
