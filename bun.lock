@@ -6,7 +6,6 @@
       "name": "sleeper-api-mcp",
       "dependencies": {
         "@modelcontextprotocol/server": "^2.5.0",
-        "zod": "^4.2.0",
       },
       "devDependencies": {
         "@modelcontextprotocol/client": "^2.5.0",
